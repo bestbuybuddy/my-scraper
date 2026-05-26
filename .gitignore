@@ -1,0 +1,10 @@
+.env
+service_account.json
+*.session
+data/instagram_session.json
+data/*.json
+output/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
